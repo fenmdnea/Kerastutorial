@@ -1,4 +1,4 @@
-# Freezing Proxy
+# simplified
 
 ## Intro
 This repo contains an algorithm that  detects Freezing of Gait (FOG) episodes in people with Parkinson's disease (PD), and calculates the total amount of time spent freezing. The input for this algorithm is raw accelerometer and gyroscope data (.h5 formate) from subjects wearning 3 Opal sensors with one of the lumbar and two on feet (or shanks). The output is a strucutre file containing the total amount of time spent frezzing (with other information that used to calculate the output). If the users have a continous monitoring data, the output is provided for each 30 minute window. 
@@ -29,7 +29,7 @@ Currently, this repo contains everything directly under the main directory, exce
 3. Write the results to a new file in the subject's folder. 
 
 ## Algorithm flowchart
-![Algorithm flowchart](https://github.com/BDLab-OR/FoGdetection/blob/master/FOGdetection_Flowchart_updated.png)
+![Algorithm flowchart](https://github.com/BDLab-OR/simplified/blob/master/simplified_Flowchart_updated.png)
 
 ## Where do I start?
 Start in the file `saveTURNFOGmetrics_MM_Vrutang.m`. You will first need to change the `studyDirectory` variable to your own path to the Freezing-Proxy directory. This script assumes that you have the patient information in subfolders under the Freezing-Proxy directory named something like `Subject01`. If your setup is different, you will either need to conform to the script's expectations, or locally modify the script so that it is getting information from the right place. 
